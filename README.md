@@ -399,12 +399,9 @@ Deployment Link: https://smart-food-delivery-route-optimizer.vercel.app/login
 
 GitHub: https://github.com/revanth526
 
+
 LinkedIn: https://www.linkedin.com/in/revanthkumar206/
 
 ---
 
-# 📄 License
 
-This project is licensed under the MIT License.
-
----
